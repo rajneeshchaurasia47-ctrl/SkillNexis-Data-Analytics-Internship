@@ -1,0 +1,8 @@
+700 input and retained rows; 525 train, 175 test.
+Sales: 118,726,350.26
+Profit: 16,893,702.26
+Margin: 14.23%
+MAE: 8114.1359
+RMSE: 15640.9253
+R2: 0.9955
+Baseline MAE: 182896.3754
