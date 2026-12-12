@@ -1,0 +1,9 @@
+Original rows: 32
+Missing dates: 1
+Missing calories: 2
+Duplicates: 1
+Cleaned rows: 28
+Mean calories by workout type:
+Long 317.359091
+Medium 295.480000
+Short 195.100000
